@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisualCut Studio — Website Under Development</title>
+  <meta name="description" content="VisualCut Studio — Video Agency Platform. Our website is currently under development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #fafafa;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #ff6a00;
+      --accent-soft: #fff3eb;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+    }
+
+    .cone-wrapper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 112px;
+      height: 112px;
+      border-radius: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      margin-bottom: 2rem;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      background: var(--accent-soft);
+      color: #c2410c;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: var(--border);
+      margin: 0 auto 1.5rem;
+      border-radius: 2px;
+    }
+
+    .brand {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .brand strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="cone-wrapper" aria-hidden="true">
+      <!-- VLC-inspired Traffic Cone Icon -->
+      <svg width="68" height="68" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Base -->
+        <path d="M12 52C12 50.3431 13.3431 49 15 49H49C50.6569 49 52 50.3431 52 52V55C52 56.1046 51.1046 57 50 57H14C12.8954 57 12 56.1046 12 55V52Z" fill="#E05500"/>
+        <path d="M10 54.5C10 53.6716 10.6716 53 11.5 53H52.5C53.3284 53 54 53.6716 54 54.5V56C54 56.5523 53.5523 57 53 57H11C10.4477 57 10 56.5523 10 56V54.5Z" fill="#C94A00"/>
+        <!-- Cone Body -->
+        <path d="M27.2 10.5C27.7 8.9 29.2 8 32 8C34.8 8 36.3 8.9 36.8 10.5L47.5 49H16.5L27.2 10.5Z" fill="#FF6A00"/>
+        <!-- White Reflective Stripes -->
+        <path d="M24.1 21.5H39.9L41.8 28.5H22.2L24.1 21.5Z" fill="#FFFFFF"/>
+        <path d="M20.3 35.5H43.7L45.7 42.5H18.3L20.3 35.5Z" fill="#FFFFFF"/>
+        <!-- Subtle Highlight -->
+        <path d="M28.5 10.5C28.8 9.4 29.8 8.8 31.2 8.6L21.5 49H18.5L28.5 10.5Z" fill="#FF8533" fill-opacity="0.45"/>
+        <!-- Subtle Play Triangle on Center Stripe -->
+        <path d="M30.4 23.1L34.4 25L30.4 26.9V23.1Z" fill="#FF6A00"/>
+      </svg>
+    </div>
+
+    <div class="badge">
+      <span class="dot"></span>
+      Website Under Development
+    </div>
+
+    <h1>VisualCut Studio</h1>
+    <p class="subtitle">
+      Our video agency platform is currently being crafted. We'll be launching soon.
+    </p>
+
+    <div class="divider"></div>
+    <p class="brand"><strong>visualcut.com.bd</strong> &middot; Video Agency Platform</p>
+  </main>
+</body>
+</html>
